@@ -1,9 +1,14 @@
 [[images/linq-sharepoint-logo.png]]
 
-**Untech.SharePoint** is a set of libraries that extend LINQ and provide you a new way for work with SP.
+Welcome to Untech.SharePoint wiki!
+
+### About
+
+**Untech.SharePoint** - is a set of libraries that extend LINQ and provide to you a new way for work with SP.
+
 The main feature of those libraries is that they support both server and client-side SharePoint object models.
 
-Briefly speaking, you can do next things:
+And these libraries allow you do next things:
 
 * Define your entities:
 
@@ -55,7 +60,7 @@ Briefly speaking, you can do next things:
     var ctx = new WebDataContext(clientCtx, cfg);
 ```
 
-And in the end you will be able to use next:    
+* And in the end you will be able to do next:    
 
 ```cs
     var result = ctx.TestList
