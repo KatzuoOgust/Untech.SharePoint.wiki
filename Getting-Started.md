@@ -1,6 +1,6 @@
 ## Installation
 
-* To install library for work with CSOM and all dependencies, run the following NuGet command:
+* To install library for work with CSOM and all dependencies, run the following [NuGet](https://nuget.org) command:
 
 ```powershell
 	Install-Package Untech.SharePoint.Client

@@ -1,14 +1,14 @@
 **Intro**
 
-* [Intro](http://github.com/happi-cat/untech.sharepoint/wiki)
-* [Getting Started](http://github.com/happi-cat/untech.sharepoint/wiki/Getting-Started)
+* [Home](https://github.com/happi-cat/untech.sharepoint/wiki)
+* [Getting Started](https://github.com/happi-cat/untech.sharepoint/wiki/Getting-Started)
 
 **Cookbook**
 
-* [How It Works](http://github.com/happi-cat/untech.sharepoint/wiki/How-It-Works)
-* [How To Use](http://github.com/happi-cat/untech.sharepoint/wiki/How-To-Use)
+* [How It Works](https://github.com/happi-cat/untech.sharepoint/wiki/How-It-Works)
+* [How To Use](https://github.com/happi-cat/untech.sharepoint/wiki/How-To-Use)
 
 **Help**
 
-* [Troubleshooting](http://github.com/happi-cat/untech.sharepoint/wiki/Troubleshooting)
-* [FAQ](http://github.com/happi-cat/untech.sharepoint/wiki/FAQ)
+* [Troubleshooting](https://github.com/happi-cat/untech.sharepoint/wiki/Troubleshooting)
+* [FAQ](https://github.com/happi-cat/untech.sharepoint/wiki/FAQ)

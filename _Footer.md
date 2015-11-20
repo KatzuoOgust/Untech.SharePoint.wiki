@@ -1,2 +1,2 @@
 **Find Me:**
-[LinkedIn](https://www.linkedin.com/profile/view?id=263014095) | [Twitter](https://twitter.com/#!/SvirskiSiarhei) | [Github](http://github.com/Happi-cat)
+[LinkedIn](https://www.linkedin.com/profile/view?id=263014095) | [Twitter](https://twitter.com/#!/SvirskiSiarhei) | [Github](https://github.com/Happi-cat)
