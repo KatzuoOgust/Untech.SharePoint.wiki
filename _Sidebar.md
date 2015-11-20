@@ -1,11 +1,5 @@
-### Intro
-
-* [Home](/)
-
-### Getting Started
-
-* [Getting Started](/Getting\ Started)
-
-### Troubleshooting
-
-* [Troubleshooting](/Troubleshooting)
+* [Home](http://github.com/happi-cat/untech.sharepoint/wiki)
+* [Getting Started](http://github.com/happi-cat/untech.sharepoint/wiki/Getting-Started)
+* [How It Works](http://github.com/happi-cat/untech.sharepoint/wiki/How-It-Works)
+* [How To Use](http://github.com/happi-cat/untech.sharepoint/wiki/How-To-Use)
+* [Troubleshooting](http://github.com/happi-cat/untech.sharepoint/wiki/Troubleshooting)
