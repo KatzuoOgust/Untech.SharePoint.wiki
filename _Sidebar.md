@@ -1,11 +1,11 @@
 ### Intro
 
-* [Home](Home.md)
+* [Home](/)
 
 ### Getting Started
 
-* [Getting Started](Getting\ Started.md)
+* [Getting Started](/Getting\ Started)
 
 ### Troubleshooting
 
-* [Troubleshooting](Troubleshooting.md)
+* [Troubleshooting](/Troubleshooting)
