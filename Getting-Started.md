@@ -1,4 +1,17 @@
+## Pre-requisites
+
+* CSOM:
+
+* SSOM:
+
+
 ## Installation
+
+To install library for work with 
+
+* CSOM:
+
+* SSOM:
 
 * To install library for work with CSOM and all dependencies, run the following [NuGet](https://nuget.org) command:
 

@@ -1,6 +1,6 @@
 **Intro**
 
-* [About](https://github.com/happi-cat/untech.sharepoint/wiki)
+* [About](https://github.com/happi-cat/untech.sharepoint/wiki/About)
 
 **Getting started**
 
