@@ -1,10 +1,10 @@
+# Welcome to Untech.SharePoint wiki!
+
 [[images/linq-sharepoint-logo.png]]
 
-Welcome to Untech.SharePoint wiki!
+**Please use the sidebar on the right to navigate through this WIKI.**
 
-### About
-
-**Untech.SharePoint** - is a set of libraries that extend LINQ and provide to you a new way for work with SP.
+**Untech.SharePoint** is a set of libraries that extend LINQ and provide to you a new way for work with SP.
 
 The main feature of those libraries is that they support both server and client-side SharePoint object models.
 
