@@ -40,6 +40,7 @@ Id     | _Optional_ | SP Content Type Id. "0x01" is used by default.
 Name   | _Optional_ | SP Content Type name.
 
 **SpList** options
+
 Option | Required   | Meaning
 -------|------------|---------------
 Title  | _Optional_ | SP list title. Member name is used as a List Title by default.
@@ -126,7 +127,8 @@ ISpList<T> inherits from IQueryable<T> so you can query items like in example be
 
 ## Get, Add, Update, Delete item
 
-Usage of these methods will be identical and will have common limitations (i.e. they can be used with non-external SP lists and if entity has SP Id field).
+Usage of these methods will be identical and will have common limitations.
+They can be used with non-external SP lists only and entity type should have mapped Id field.
 
 ```cs
 	ctx.TestList.Update(item);
