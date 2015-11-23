@@ -81,5 +81,5 @@ Briefly speaking, you can do next things:
 
 * Use Get, Add, Update, Delete
 ```cs
-    ctx.Update(item);
+    ctx.TestList.Update(item);
 ```

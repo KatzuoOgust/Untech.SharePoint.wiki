@@ -10,19 +10,21 @@ This project contains next main libraries:
 
 Library                      | Description 
 -----------------------------|-------------
-**Untech.SharePoint.Common** | Defines data meta-models, query models. Contains common field converters and other common logic.
-**Untech.SharePoint.Client** | Contains CSOM-specific code.
-**Untech.SharePoint.Server** | Contains SSOM-specific code.
+**Untech.SharePoint.Common** | Meta-models, query models, field converters, common logic.
+**Untech.SharePoint.Client** | CSOM-specific code.
+**Untech.SharePoint.Server** | SSOM-specific code.
 
 
 ## Pre-requisites
 
-* **Untech.SharePoint.Common** dependencies:
+**Untech.SharePoint.Common** dependencies:
 	* [Newtonsoft.Json](https://www.nuget.org/packages/newtonsoft.json/)
-* **Untech.SharePoint.Client**:
+
+**Untech.SharePoint.Client** dependencies:
 	* Untech.SharePoint.Common
 	* [Microsoft.SharePoint.Client.dll](https://www.nuget.org/packages/Microsoft.SharePointOnline.CSOM/). 
-* **Untech.SharePoint.Server**:
+
+**Untech.SharePoint.Server** dependencies:
 	* Untech.SharePoint.Common
 	* Microsoft.SharePoint.dll
 
