@@ -1,11 +1,11 @@
 **Intro**
 
-* [About](https://github.com/happi-cat/untech.sharepoint/wiki/About)
+* [About](./About)
 
 **Getting started**
 
-* [Getting Started](https://github.com/happi-cat/untech.sharepoint/wiki/Getting-Started)
-* [Basic Usage](https://github.com/happi-cat/untech.sharepoint/wiki/Basic-Usage)
+* [Getting Started](./Getting-Started)
+* [Basic Usage](./Basic-Usage)
 
 **Advanced usage**
 
