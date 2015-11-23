@@ -22,8 +22,9 @@ Here are the main pros & cons:
 
 ## Comparison with analogues
 
-* **SPMetal**:
+#### **SPMetal**
 
 	[+] Supports join operation
 	[-] Doesn’t support external lists
 	[-] Doesn’t support CSOM (it was designed for SSOM)
+
