@@ -1,7 +1,7 @@
 **Contents**
 
 1. [Project structure](#project-structure)
-2. [Pre-requisites](#pre-requisits)
+2. [Pre-requisites](#pre-requisites)
 3. [Installation](#installation)
 
 ## Project structure

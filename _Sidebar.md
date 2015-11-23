@@ -3,7 +3,7 @@
 
 **Getting started**
 * [Getting Started](Getting-Started)
-	* [Installation](Getting-Started#Installation)
+	* [Installation](Getting-Started#installation)
 * [Basic Usage](Basic-Usage)
 
 **Advanced usage**
@@ -12,9 +12,9 @@
 * Data Context
 * Config
 * [Converters](Converters)
-	* [Built-in](Converters#Built-In)
-	* [Custom](Converters#Custom)
-	* [Writing Converter](Converters#Writing-Own-Converter)
+	* [Built-in](Converters#built-In)
+	* [Custom](Converters#custom)
+	* [Writing Converter](Converters#writing-own-converter)
 * [How To Use](How-To-Use)
 
 **Support**
