@@ -8,14 +8,13 @@
 
 **Advanced usage**
 * [How It Works](How-It-Works)
-* Annotation
-* Data Context
-* Config
+* [Meta Models](Meta-Models)
+* [Query Models](Query-Models)
+* [Mappings Sources](Mappings-Sources)
 * [Converters](Converters)
-	* [Built-in](Converters#built-In)
-	* [Custom](Converters#custom)
+	* [Built-in](Converters#built-in-converters)
+	* [Custom](Converters#custom-converters)
 	* [Writing Converter](Converters#writing-own-converter)
-* [How To Use](How-To-Use)
 
 **Support**
 * [FAQ](FAQ)
