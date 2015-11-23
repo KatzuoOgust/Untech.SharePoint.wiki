@@ -31,13 +31,13 @@ Library                      | Description
 
 Installation will depend on object model you use: 
 
-* *Client Object Model*: to install library and all dependencies, run the following [NuGet](https://nuget.org) command:
+* **Client Object Model**: to install library and all dependencies, run the following [NuGet](https://nuget.org) command:
 
 	```powershell
 		Install-Package Untech.SharePoint.Client
 	```	
 
-* *Server Object Model*: to install library and all dependencies, use the following [NuGet](https://nuget.org) command:
+* **Server Object Model**: to install library and all dependencies, use the following [NuGet](https://nuget.org) command:
 
 	```powershell
 		Install-Package Untech.SharePoint.Server
