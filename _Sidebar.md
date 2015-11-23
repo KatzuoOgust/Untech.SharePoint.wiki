@@ -1,6 +1,6 @@
 **Intro**
 
-* [About][About]
+* [About](About)
 
 **Getting started**
 
