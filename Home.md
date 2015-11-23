@@ -1,17 +1,27 @@
 # Welcome to Untech.SharePoint wiki!
 
-[[images/linq-sharepoint-logo.png]]
+<p align = center>[[images/linq-sharepoint-logo.png]]</p>
 
 **Please use the sidebar on the right to navigate through this WIKI.**
 
-**Untech.SharePoint** is a set of libraries that extend LINQ and provide to you a new way for work with SP.
+---
 
-The main feature of those libraries is that they support both server and client-side SharePoint object models.
+**Untech.SharePoint** is a set of libraries that extends LINQ and gives you a new way to work with lists in SharePoint.
 
-And these libraries allow you do next things:
+Here are the main project features:
+* Supports both CSOM and SSOM
+* Annotational mapping (i.e. based on attributes)
+* Supports custom mappings
+* Built-in base field converters
+* Supports custom field converters
+* Can work with external lists
+* Supports Get, Add, Update, Delete methods on non-external lists
 
-* Define your entities:
+---
 
+Briefly speaking, you can do next things:
+
+* Annotate entities:
 ```cs
     [SpContentType]
     public class TestListItem : Entity
@@ -25,7 +35,6 @@ And these libraries allow you do next things:
 ```
 
 * Define a context:
-
 ```cs
  	public class WebDataContext : SpServerContext<WebDataContext>
     {
@@ -36,12 +45,14 @@ And these libraries allow you do next things:
         }
 
         [SpList(Title = "Test List")]
-        public ISpList<TestListItem> TestList { get { return GetList(x => x.TestList); }}
+        public ISpList<TestListItem> TestList 
+        { 
+        	get { return GetList(x => x.TestList); }
+    	}
     }
 ```
 
-* Register all things that you need, like data contexts and converters:
-
+* Register all contexts and converters, initialize context:
 ```cs
 	// SSOM:
     var cfg = ServerConfig.Begin()
@@ -60,11 +71,15 @@ And these libraries allow you do next things:
     var ctx = new WebDataContext(clientCtx, cfg);
 ```
 
-* And in the end you will be able to do next:    
-
+* Use IQueryable
 ```cs
     var result = ctx.TestList
         .Where(n => n.SomeField.StartsWith("TTT") && n.SomeField2 == "Approved")
         .Where(n => n.Title.Contains("LALA"))
         .ToList();
+```
+
+* Use Get, Add, Update, Delete
+```cs
+    ctx.Update(item);
 ```
