@@ -1,28 +1,46 @@
-`[ TOC ]`
+**Contents**
+
+1. [Project structure](#project-structure)
+2. [Pre-requisites](#pre-requisits)
+3. [Installation](#installation)
+
+## Project structure
+
+This project contains next main libraries:
+
+Library                      | Description 
+-----------------------------|-------------
+**Untech.SharePoint.Common** | Defines data meta-models, query models. Contains common field converters and other common logic.
+**Untech.SharePoint.Client** | Contains CSOM-specific code.
+**Untech.SharePoint.Server** | Contains SSOM-specific code.
+
 
 ## Pre-requisites
 
-* CSOM:
-
-* SSOM:
+* **Untech.SharePoint.Common** dependencies:
+	* [Newtonsoft.Json](https://www.nuget.org/packages/newtonsoft.json/)
+* **Untech.SharePoint.Client**:
+	* Untech.SharePoint.Common
+	* [Microsoft.SharePoint.Client.dll](https://www.nuget.org/packages/Microsoft.SharePointOnline.CSOM/). 
+* **Untech.SharePoint.Server**:
+	* Untech.SharePoint.Common
+	* Microsoft.SharePoint.dll
 
 
 ## Installation
 
-To install library for work with 
+Installation will depend on object model you use: 
 
-* CSOM:
+* Client Object Model:
+	To install library and all dependencies, run the following [NuGet](https://nuget.org) command:
 
-* SSOM:
+	```powershell
+		Install-Package Untech.SharePoint.Client
+	```	
 
-* To install library for work with CSOM and all dependencies, run the following [NuGet](https://nuget.org) command:
+* Server Object Model:
+	To install library and all dependencies, use the following [NuGet](https://nuget.org) command:
 
-```powershell
-	Install-Package Untech.SharePoint.Client
-```
-
-* To install library for work with SSOM, use the following NuGet command:
-
-```powershell
-	Install-Package Untech.SharePoint.Server
-```
+	```powershell
+		Install-Package Untech.SharePoint.Server
+	```
