@@ -18,15 +18,15 @@ Library                      | Description
 ## Pre-requisites
 
 **Untech.SharePoint.Common** dependencies:
-	* [Newtonsoft.Json](https://www.nuget.org/packages/newtonsoft.json/)
+* [Newtonsoft.Json](https://www.nuget.org/packages/newtonsoft.json/)
 
 **Untech.SharePoint.Client** dependencies:
-	* Untech.SharePoint.Common
-	* [Microsoft.SharePoint.Client.dll](https://www.nuget.org/packages/Microsoft.SharePointOnline.CSOM/). 
+* Untech.SharePoint.Common
+* [Microsoft.SharePoint.Client.dll](https://www.nuget.org/packages/Microsoft.SharePointOnline.CSOM/). 
 
 **Untech.SharePoint.Server** dependencies:
-	* Untech.SharePoint.Common
-	* Microsoft.SharePoint.dll
+* Untech.SharePoint.Common
+* Microsoft.SharePoint.dll
 
 
 ## Installation
