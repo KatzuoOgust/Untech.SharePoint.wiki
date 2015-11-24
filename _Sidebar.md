@@ -15,6 +15,7 @@
 	* [Built-in](Converters#built-in-converters)
 	* [Custom](Converters#custom-converters)
 	* [Writing Converter](Converters#writing-own-converter)
+* [Diagnostics](Diagnostics)
 
 **Support**
 * [FAQ](FAQ)
