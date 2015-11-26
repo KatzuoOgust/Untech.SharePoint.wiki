@@ -17,14 +17,7 @@ Steps
 * Add namespace usage `using using Untech.SharePoint.Common.Mappings.Annotation;`
 * Annotate enities and their members with attributes:
 
-Attribute Name | Applied To        | Meaning
----------------|-------------------|-----------------
-SpField        | Property or field | Specifies member that should be mapped to existing SP Field. Can configure SP field internal name, SP field type as string and custom field converter.
-SpFieldRemoved | Proeprty or field | Specifies SP field that was in SP ContentType earlier but it is removed currently.
-SpContentType  | Class             | Used for describing SP ContentType. Can configure SP content type Id and Name.
-SpList         | Proeprty          | Specifies member that should be mapped to SP list. Can configure SP list title.
-
-**SpFieldAttribute** options
+**SpFieldAttribute**. Specifies member that should be mapped to existing SP Field.
 
 Option              | Required   | Meaning
 --------------------|------------|---------------
@@ -32,14 +25,17 @@ InternalName        | _Optional_ | SP field internal name. Member name is used a
 FieldType           | _Optional_ | SP field type as string. If it wasn't specified it will be resolved automatically.
 CustomConverterType | _Optional_ | Type of custom field converter that implements IFieldConverter
 
-**SpContentTypeAttribute** options
+**SpFieldRemovedAttribute**. Specifies SP field that was in SP ContentType earlier but it is removed currently.
+
+
+**SpContentTypeAttribute**. Used for describing SP ContentType and can be applied to any class. This attribute is optional and can be omited.
 
 Option | Required   | Meaning
 -------|------------|---------------
 Id     | _Optional_ | SP Content Type Id. "0x01" is used by default.
 Name   | _Optional_ | SP Content Type name.
 
-**SpListAttribute** options
+**SpListAttribute**. Specifies member that should be mapped to SP list. Can configure SP list title.
 
 Option | Required   | Meaning
 -------|------------|---------------
