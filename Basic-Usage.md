@@ -26,20 +26,20 @@ SpList         | Proeprty          | Specifies member that should be mapped to S
 
 **SpFieldAttribute** options
 
-Option       | Required   | Meaning
--------------|------------|---------------
-InternalName | _Optional_ | SP field internal name. Member name is used as an Internal Name by default.
-FieldType    | _Optional_ | SP field type as string. If it wasn't specified it will be resolved automatically.
+Option              | Required   | Meaning
+--------------------|------------|---------------
+InternalName        | _Optional_ | SP field internal name. Member name is used as an Internal Name by default.
+FieldType           | _Optional_ | SP field type as string. If it wasn't specified it will be resolved automatically.
 CustomConverterType | _Optional_ | Type of custom field converter that implements IFieldConverter
 
-**SpContentType** options
+**SpContentTypeAttribute** options
 
 Option | Required   | Meaning
 -------|------------|---------------
 Id     | _Optional_ | SP Content Type Id. "0x01" is used by default.
 Name   | _Optional_ | SP Content Type name.
 
-**SpList** options
+**SpListAttribute** options
 
 Option | Required   | Meaning
 -------|------------|---------------
