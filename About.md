@@ -16,15 +16,19 @@ Here are the main pros & cons:
 	[+] Supports Get, Add, Update, Delete methods on non-external lists
 	[+] Supports tranlsation of most Queryable methods to CAML query
 
-	[-] Doesn't support tranlsation Queryable.Join to CAML-join
+	[-] Doesn't support tranlsation Queryable.Join to CAML-join (i.e. it would be executed on this side)
 	[-] Cannot track changes
 
 
 ## Comparison with analogues
 
-#### **SPMetal**
+#### SPMetal
 
 	[+] Supports join operation
+	[+] Can track changes
+	[+] Better support of lookups and relations.
+
+	[-] Fields liek Created, CreatedBy, Modified, ModifiedBy are not created by SPMetal
 	[-] Doesn’t support external lists
-	[-] Doesn’t support CSOM (it was designed for SSOM)
+	[-] Doesn’t support CSOM
 
