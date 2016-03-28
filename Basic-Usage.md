@@ -1,4 +1,4 @@
-Steps
+**Basic steps**
 
 1. [Create and annotate entities](#create-and-annotate-entities)
 2. [Create data context](#create-data-context)
@@ -12,62 +12,19 @@ Steps
 
 * Create enities
 * Your entity can be inherited from `Untech.SharePoint.Common.Models.Entity` class 
-  that has few built-in SP fields.
-* Add Untech.SharePoint.Common library reference.
-* Add namespace usage `using using Untech.SharePoint.Common.Mappings.Annotation;`
-* Annotate enities and their members with attributes:
+  that already has few built-in SP fields.
+* Add **Untech.SharePoint.Common** library reference.
+* Add namespace usage: `using Untech.SharePoint.Common.Mappings.Annotation;`.
+* Annotate enities and their members with `SpField` attributes. Full list of annotational attributes can be found [here](Annotational-Mapping).
 
-#### SpFieldAttribute
-
-Specifies member that should be mapped to existing SP Field.
-
-Option              | Required   | Meaning
---------------------|------------|---------------
-InternalName        | _Optional_ | SP field internal name. Member name is used as an Internal Name by default.
-FieldType           | _Optional_ | SP field type as string. If it wasn't specified it will be resolved automatically.
-CustomConverterType | _Optional_ | Type of custom field converter that implements IFieldConverter
-
-#### SpFieldRemovedAttribute
-
-Specifies SP field that was in SP ContentType earlier but it is removed currently.
-
-
-#### SpContentTypeAttribute
-
-Used for describing SP ContentType and can be applied to any class. This attribute is optional and can be omited.
-
-Option | Required   | Meaning
--------|------------|---------------
-Id     | _Optional_ | SP Content Type Id. "0x01" is used by default.
-Name   | _Optional_ | SP Content Type name.
-
-#### SpListAttribute
-
-Specifies member that should be mapped to SP list. Can configure SP list title.
-
-Option | Required   | Meaning
--------|------------|---------------
-Title  | _Optional_ | SP list title. Member name is used as a List Title by default.
-
-Example:
-```cs
-	public class TestListItem
-	{
-		[SpField]
-		public virtual string Field1 { get; set; }
-
-		[SpField]
-		public virtual string Field2 { get; set; }
-	}
-```
 
 ## Create data context
 
-* Create data context
-* Inherit it from SpClientContext for CSOM or inherit it from SpServerContext for SSOM.
-* Add properties that will return ISpList<T>. T is a content type entity.
-* Add getter to list properties: `return GetList(ctx => ThisProperty);`
-* Annotate list properties with SpList attribute
+* Create data context class
+* Inherit it from `Untech.SharePoint.Client.Data.SpClientContext` for CSOM or inherit it from `Untech.SharePoint.Server.SpServerContext` for SSOM.
+* Add properties that will return `Untech.SharePoint.Common.Data.ISpList<T>`. *T* represents class that will be associated with the specified list content type.
+* Add getter to list properties: `return GetList(ctx => ThisProperty);`.
+* Annotate list properties with SpList attribute.
 
 Example:
 ```cs
@@ -81,19 +38,25 @@ Example:
 		{ 
 			get { return GetList(x => x.TestList); }
 		}
+
+		[SpList]
+		public ISpList<TestListItem> AnotherTestList 
+		{ 
+			get { return GetList(x => x.AnotherTestList); }
+		}
 	}
 ```
 
 ## Build config
 
-* Init config builder.
+* Initialize config builder.
 
 ```cs
 	var cfgBuilder = Untech.SharePoint.Client.Config.ClientConfig.Begin() // CSOM
 	var cfgBuidler = Untech.SharePoint.Server.Config.ServerConfig.Begin() // SSOM
 ```
 
-* Register context and their mappings sources:
+* Register all data contexts and specify their mappings sources:
 
 ```cs
 	cfgBuilder.RegisterMappings(n => n.Annotated<WebDataContext>());

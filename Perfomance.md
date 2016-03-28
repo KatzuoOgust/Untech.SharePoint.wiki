@@ -1,3 +1,5 @@
+**Contents** 
+
 1. [Fetch all items with all fields](#fetch-all-items-and-all-fields)
 2. [Fetch all items, but fetch only ID and Title fields](#fetch-all-items-and-select-id-and-title-fields-only)
 3. [Filter items and fetch all fields](#filter-items--select-all-fields)

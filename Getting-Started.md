@@ -6,13 +6,18 @@
 
 ## Project structure
 
-This project contains next main libraries:
+This project consists from next main projects (i.e. libraries):
 
 Library                      | Description 
 -----------------------------|-------------
-**Untech.SharePoint.Common** | Meta-models, query models, field converters, common logic.
+**Untech.SharePoint.Common** | Contains all meta-models, query models, field converters. Includes common logic and interfaces.
 **Untech.SharePoint.Client** | CSOM-specific code.
 **Untech.SharePoint.Server** | SSOM-specific code.
+
+And it also includes next test projects:
+* Untech.SharePoint.Common.Test
+* Untech.SharePoint.Client.Test
+* Untech.SharePoint.Server.Test
 
 
 ## Pre-requisites
@@ -33,13 +38,13 @@ Library                      | Description
 
 Installation will depend on object model you use: 
 
-* **Client Object Model**: to install library and all dependencies, run the following [NuGet](https://nuget.org) command:
+* To install library and all dependencies for **Client Object Model**, run the following [NuGet](https://nuget.org) command:
 
 	```powershell
 		Install-Package Untech.SharePoint.Client
 	```	
 
-* **Server Object Model**: to install library and all dependencies, use the following [NuGet](https://nuget.org) command:
+* To install library and all dependencies for **Server Object Model**, use the following [NuGet](https://nuget.org) command:
 
 	```powershell
 		Install-Package Untech.SharePoint.Server
