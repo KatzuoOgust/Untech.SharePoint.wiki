@@ -15,7 +15,7 @@
   that already has few built-in SP fields.
 * Add **Untech.SharePoint.Common** library reference.
 * Add namespace usage: `using Untech.SharePoint.Common.Mappings.Annotation;`.
-* Annotate enities and their members with `SpField` attributes. Full list of annotational attributes can be found [here](Annotational-Mapping).
+* Annotate enities and their members with `SpField` attributes. Full list of annotational attributes can be found [here](Annotation-Mapping).
 
 
 ## Create data context
