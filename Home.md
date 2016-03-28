@@ -9,10 +9,10 @@
 **Untech.SharePoint** is a set of libraries that extends LINQ and gives you a new way to work with lists in SharePoint.
 
 Here are the main project features:
-* Supports both CSOM and SSOM
-* Annotational mapping (i.e. based on attributes)
-* Supports custom mappings
-* Built-in base field converters
-* Supports custom field converters
-* Can work with external lists
-* Supports Get, Add, Update, Delete methods on non-external lists
+* Supports both CSOM and SSOM;
+* Annotational mapping (i.e. based on attributes);
+* Supports custom mappings;
+* Built-in field converters;
+* Supports custom field converters;
+* Can work with external lists;
+* Supports Get, Add, Update, Delete methods on non-external lists;

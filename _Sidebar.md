@@ -1,6 +1,7 @@
 **Intro**
 * [About](About)
 * [Roadmap](Roadmap)
+* [Perfomance](Perfomance)
 
 **Getting started**
 * [Getting Started](Getting-Started)
