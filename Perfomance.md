@@ -1,4 +1,10 @@
-### Preface
+1. [Fetch all items with all fields](#fetch-all-items-and-all-fields)
+2. [Fetch all items, but fetch only ID and Title fields](#fetch-all-items-and-select-id-and-title-fields-only)
+3. [Filter items and fetch all fields](#filter-items--select-all-fields)
+4. [Take first 10 items with all fields](#take-first-10-items-with-all-fields)
+5. [Filter items and select top 10 with all fields](#filter--take-first-10-items-with-all-fields)
+6. [Filter items and select first item with all fields](#filter--take-first-1-item-with-all-fields)
+7. [Filter items and select last item with all fields](#filter--take-last-1-item-with-all-fields)
 
 Test list contains 10 fields:
 * Standard fields like: ID, Title, Created, Author, Modified, Editor, ContentTypeId;
@@ -8,14 +14,6 @@ Test list contains 10 fields:
 
 All LINQ queries and equivalent CAML queries can be found [here](https://github.com/Happi-cat/Untech.SharePoint/blob/master/Untech.SharePoint.Common.Test/Spec/QueryablePerfomance.cs).
 
-#### Test scenarios:
-1. [Fetch all items with all fields](#fetch-all-items-and-all-fields)
-2. [Fetch all items, but fetch only ID and Title fields](#fetch-all-items-and-select-id-and-title-fields-only)
-3. [Filter items and fetch all fields](#filter-items--select-all-fields)
-4. [Take first 10 items with all fields](#take-first-10-items-with-all-fields)
-5. [Filter items and select top 10 with all fields](#filter--take-first-10-items-with-all-fields)
-6. [Filter items and select first item with all fields](#filter--take-first-1-item-with-all-fields)
-7. [Filter items and select last item with all fields](#filter--take-last-1-item-with-all-fields)
 
 ### Fetch all items and all fields
 
