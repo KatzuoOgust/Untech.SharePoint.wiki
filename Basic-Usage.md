@@ -10,8 +10,7 @@
 
 ## Create and annotate entities
 
-* Create enities
-* Your entity can be inherited from `Untech.SharePoint.Common.Models.Entity` class 
+* Create enities. Entity class can be inherited from `Untech.SharePoint.Common.Models.Entity` class 
   that already has few built-in SP fields.
 * Add **Untech.SharePoint.Common** library reference.
 * Add namespace usage: `using Untech.SharePoint.Common.Mappings.Annotation;`.
@@ -69,9 +68,9 @@ Example:
 	var cfgBuidler = Untech.SharePoint.Server.Config.ServerConfig.Begin() // SSOM
 ```
 
-> NOTE: Configuration that built with ClientConfig cannot be used with SSOM and vice versa. 
-> ClientConfig - registers common & client specific field converters.
-ServerConfig - registers common & server specific field converters.
+**NOTE**: Configuration that built with ClientConfig cannot be used with SSOM and vice versa. 
+*ClientConfig* - registers common & client specific field converters.
+*ServerConfig* - registers common & server specific field converters.
 
 
 * Register all data contexts and specify their mappings sources:
@@ -83,7 +82,7 @@ ServerConfig - registers common & server specific field converters.
 
 * Complete configuration: `var cfg = cfgBuilder.Build();`
 
-> NOTE: Configuration instance can be done as a singleton.
+**NOTE**: Configuration instance can be done as a singleton.
 
 
 ## Context initialization and usage
@@ -110,7 +109,7 @@ ISpList<T> inherits from IQueryable<T> so you can query items like in example be
 
 ```
 
-> NOTE: By default each query will have filter by content type equality. But this behaviour can be changed during `GetList` call in data context.
+**NOTE**: By default each Linq-query will add filter by content type equality in CAML-query. But this behaviour can be changed during `GetList` call in data context.
 
 ## Get, Add, Update, Delete item
 
