@@ -22,27 +22,40 @@
 
 * Create data context class
 * Inherit it from `Untech.SharePoint.Client.Data.SpClientContext` for CSOM or inherit it from `Untech.SharePoint.Server.SpServerContext` for SSOM.
+  Or you can inherit it from `Untech.SharePoint.Common.Data.SpContext` to easily reuse data context with SSOM, CSOM.
 * Add properties that will return `Untech.SharePoint.Common.Data.ISpList<T>`. *T* represents class that will be associated with the specified list content type.
 * Add getter to list properties: `return GetList(ctx => ThisProperty);`.
 * Annotate list properties with SpList attribute.
 
 Example:
 ```cs
-	public class WebDataContext : SpServerContext<WebDataContext>
+	public class DataContext : SpContext<DataContext>
 	{
-		public WebDataContext(SPWeb web, Config config) 
-			: base(web, config) { }
+		public DataContext(ICommonService commonService)
+			: base(commonService) { }
 
-		[SpList(Title = "Test List")]
-		public ISpList<TestListItem> TestList 
-		{ 
-			get { return GetList(x => x.TestList); }
+		[SpList("/Lists/News")]
+		public ISpList<NewsModel> News 
+		{
+			get { return GetList(x => x.News); }
 		}
 
-		[SpList]
-		public ISpList<TestListItem> AnotherTestList 
-		{ 
-			get { return GetList(x => x.AnotherTestList); }
+		[SpList("/Lists/Events")]
+		public ISpList<EventModel> Events
+		{
+			get { return GetList(x => x.Events); }
+		}
+
+		[SpList("/Lists/Teams")]
+		public ISpList<TeamModel> Teams
+		{
+			get { return GetList(x => x.Teams); }
+		}
+
+		[SpList("/Lists/Projects")]
+		public ISpList<ProjectModel> Projects
+		{
+			get { return GetList(x => x.Projects); }
 		}
 	}
 ```
@@ -55,6 +68,11 @@ Example:
 	var cfgBuilder = Untech.SharePoint.Client.Config.ClientConfig.Begin() // CSOM
 	var cfgBuidler = Untech.SharePoint.Server.Config.ServerConfig.Begin() // SSOM
 ```
+
+> NOTE: Configuration that built with ClientConfig cannot be used with SSOM and vice versa. 
+> ClientConfig - registers common & client specific field converters.
+ServerConfig - registers common & server specific field converters.
+
 
 * Register all data contexts and specify their mappings sources:
 
@@ -74,11 +92,11 @@ Example:
 ```cs
 	// CSOM
     var clientCtx = new ClientContext("http://spserver/sites/some");
-    var ctx = new WebDataContext(clientCtx, cfg);
+    var ctx = new DataContext(new SpClientCommonService(clientCtx, clientCfg));
 	
 	// SSOM
 	var web = new SPSite("http://localhost/sites/some").OpenWeb();
-    var ctx = new WebDataContext(web, cfg);
+    var ctx = new DataContext(new SpServerCommonService(web, serverCfg));
 ```
 
 ## Build LINQ Query
@@ -91,6 +109,8 @@ ISpList<T> inherits from IQueryable<T> so you can query items like in example be
         .ToList();
 
 ```
+
+> NOTE: By default each query will have filter by content type equality. But this behaviour can be changed during `GetList` call in data context.
 
 ## Get, Add, Update, Delete item
 

@@ -9,11 +9,13 @@ Here are the main pros & cons:
 
 	[+] Supports both CSOM and SSOM;
 	[+] Has annotational mapping (i.e. based on attributes);
+	[+] Has class-like mapping (i.e. based on ContextMap, ContentTypeMap classes);
 	[+] Supports custom mappings;
 	[+] Has built-in field converters;
 	[+] Supports custom field converters;
 	[+] Can work with external lists;
 	[+] Supports Get, Add, Update, Delete methods on non-external lists;
+	[+] Supports batch-operations: Add, Update, Delete
 	[+] Supports tranlsation of most Queryable methods to CAML query;
 
 	[-] Doesn't support tranlsation of Queryable.Join to CAML-join;
