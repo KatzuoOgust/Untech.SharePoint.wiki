@@ -1,10 +1,14 @@
+Namespace [Untech.SharePoint.Common.Mappings.Annotation](https://github.com/Happi-cat/Untech.SharePoint/tree/master/Untech.SharePoint.Common/Mappings/Annotation)
+
+[Examples & tests](https://github.com/Happi-cat/Untech.SharePoint/tree/master/Untech.SharePoint.Common/Mappings/Annotation)
+
 #### SpFieldAttribute
 
 Specifies member that should be mapped to existing SP Field.
 
 Option              | Required   | Meaning
 --------------------|------------|---------------
-InternalName        | _Optional_ | SP field internal name. Member name is used as an Internal Name by default.
+Name                | _Optional_ | SP field internal name. Member name is used as an Internal Name by default.
 FieldType           | _Optional_ | SP field type as string. If it wasn't specified it will be resolved automatically.
 CustomConverterType | _Optional_ | Type of custom field converter that implements IFieldConverter
 
@@ -20,7 +24,7 @@ Used for describing SP ContentType and can be applied to any class. This attribu
 Option | Required   | Meaning
 -------|------------|---------------
 Id     | _Optional_ | SP Content Type Id. "0x01" is used by default.
-Name   | _Optional_ | SP Content Type name.
+Name   | _Optional_ | SP Content Type name. Is not in use.
 
 #### SpListAttribute
 
@@ -28,7 +32,7 @@ Specifies member that should be mapped to SP list. Can configure SP list title.
 
 Option | Required   | Meaning
 -------|------------|---------------
-Title  | _Optional_ | SP list title. Member name is used as a List Title by default.
+Url    | Required   | Site-relative url of the SP list.
 
 Example:
 ```cs

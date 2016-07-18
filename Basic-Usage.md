@@ -10,18 +10,21 @@
 
 ## Create and annotate entities
 
-* Create enities. Entity class can be inherited from `Untech.SharePoint.Common.Models.Entity` class 
+* Create required enities.
+  * Your entities can inherit `Untech.SharePoint.Common.Models.Entity` class 
   that already has few built-in SP fields.
-* Add **Untech.SharePoint.Common** library reference.
+* Add **Untech.SharePoint.Common** library as a reference.
 * Add namespace usage: `using Untech.SharePoint.Common.Mappings.Annotation;`.
-* Annotate enities and their members with `SpField` attributes. Full list of annotational attributes can be found [here](Annotation-Mapping).
+* Annotate enities and their members with `SpField` attributes. 
+  * Full list of annotational attributes can be found [here](Annotation-Mapping). 
+  * [Class-like mapping](Class-Like-Mapping) can be used alternatively.
 
 
 ## Create data context
 
 * Create data context class
 * Inherit it from `Untech.SharePoint.Client.Data.SpClientContext` for CSOM or inherit it from `Untech.SharePoint.Server.SpServerContext` for SSOM.
-  Or you can inherit it from `Untech.SharePoint.Common.Data.SpContext` to easily reuse data context with SSOM, CSOM.
+  Or you can inherit it from `Untech.SharePoint.Common.Data.SpContext` in order to easily reuse data context with SSOM, CSOM.
 * Add properties that will return `Untech.SharePoint.Common.Data.ISpList<T>`. *T* represents class that will be associated with the specified list content type.
 * Add getter to list properties: `return GetList(ctx => ThisProperty);`.
 * Annotate list properties with SpList attribute.
@@ -68,7 +71,7 @@ Example:
 	var cfgBuidler = Untech.SharePoint.Server.Config.ServerConfig.Begin() // SSOM
 ```
 
-**NOTE**: Configuration that built with ClientConfig cannot be used with SSOM and vice versa. 
+**NOTE**: Configuration that was built with ClientConfig cannot be used with SSOM as well as ServerConfig cannot be used with CSOM. 
 *ClientConfig* - registers common & client specific field converters.
 *ServerConfig* - registers common & server specific field converters.
 
@@ -109,7 +112,7 @@ ISpList<T> inherits from IQueryable<T> so you can query items like in example be
 
 ```
 
-**NOTE**: By default each Linq-query will add filter by content type equality in CAML-query. But this behaviour can be changed during `GetList` call in data context.
+**NOTE**: Each Linq-query will add equality-filter by default if it's not an external list. That additional filter will be represented in CAML-query by equality with content type id. There are also should be mentioned that this behaviour can be changed during `GetList` call in data context.
 
 ## Get, Add, Update, Delete item
 

@@ -8,30 +8,31 @@
 
 This project consists from next main projects (i.e. libraries):
 
-Library                      | Description 
------------------------------|-------------
-**Untech.SharePoint.Common** | Contains all meta-models, query models, field converters. Includes common logic and interfaces.
-**Untech.SharePoint.Client** | CSOM-specific code.
-**Untech.SharePoint.Server** | SSOM-specific code.
-
-And it also includes next test projects:
-* Untech.SharePoint.Common.Test
-* Untech.SharePoint.Client.Test
-* Untech.SharePoint.Server.Test
+* **Untech.SharePoint.Common** - Contains all meta-models, query models, field converters. Includes common logic and interfaces.
+* **Untech.SharePoint.Client** - CSOM-specific code.
+* **Untech.SharePoint.Server** - SSOM-specific code.
+* **Untech.SharePoint.Common.Test** - contains tests for code from Common lib, includes additional test tools, test data generators and API specifications.
+* Untech.SharePoint.Client.Test - comprises tests for Client-specific code and specification-based tests.
+* Untech.SharePoint.Server.Test - includes tests for Server-specific code and specification-based tests.
 
 
 ## Pre-requisites
 
 **Untech.SharePoint.Common** dependencies:
-* [Newtonsoft.Json](https://www.nuget.org/packages/newtonsoft.json/)
+* [Newtonsoft.Json ver. 9.0](https://www.nuget.org/packages/newtonsoft.json/)
 
 **Untech.SharePoint.Client** dependencies:
 * Untech.SharePoint.Common
-* [Microsoft.SharePoint.Client.dll](https://www.nuget.org/packages/Microsoft.SharePointOnline.CSOM/). 
+* [Microsoft.SharePoint.Client.dll ver. 16.1](https://www.nuget.org/packages/Microsoft.SharePointOnline.CSOM/). 
 
 **Untech.SharePoint.Server** dependencies:
 * Untech.SharePoint.Common
-* Microsoft.SharePoint.dll
+* Microsoft.SharePoint.dll ver 15.0.
+
+**NOTE:** Detailed info about dependencies and their version can be checked in NuGet:
+* [Common](https://www.nuget.org/packages/Untech.SharePoint.Common/)
+* [Client](https://www.nuget.org/packages/Untech.SharePoint.Client/)
+* [Server](https://www.nuget.org/packages/Untech.SharePoint.Server/)
 
 
 ## Installation
@@ -44,7 +45,7 @@ Installation will depend on object model you use:
 		Install-Package Untech.SharePoint.Client
 	```	
 
-* To install library and all dependencies for **Server Object Model**, use the following [NuGet](https://nuget.org) command:
+* And for **Server Object Model** next [NuGet](https://nuget.org) command can be used:
 
 	```powershell
 		Install-Package Untech.SharePoint.Server
