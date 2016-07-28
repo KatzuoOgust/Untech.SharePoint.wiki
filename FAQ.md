@@ -1,3 +1,9 @@
+**Contents:**
+
+* [UserInfo has an empty Email property.](#q-userinfo-has-an-empty-email-property)
+* [Query is valid but no items returned by query](#q-query-is-valid-but-no-items-returned-by-query)
+
+
 #### Q: UserInfo has an empty Email property.
 
 **A:** There are several reasons why this property is empty:
@@ -6,7 +12,7 @@
 * Earlier user field converter for SSOM had next line of code: `Email = userValue.User.Email`. But that line was removed due to high performance degradation: query worked slower in 5-7 times. 
 
 
-#### Q: Query is valid but no items were enumerated and returned by query.
+#### Q: Query is valid but no items returned by query.
 
 **A:** Probably you want to query items with content type id that doesn't match to content type id of your enity. In that case you should:
 
