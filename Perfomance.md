@@ -14,7 +14,7 @@ Test list contains 10 fields:
 * Description - multiline text field;
 * HeadingImage - URL Field.
 
-All LINQ queries and equal CAML queries can be found [here](https://github.com/Happi-cat/Untech.SharePoint/blob/master/Untech.SharePoint.Common.Test/Spec/QueryablePerfomance.cs).
+All LINQ queries and equal CAML queries can be found [here](../blob/master/Untech.SharePoint.Common.Test/Spec/QueryablePerfomance.cs).
 
 
 ### Fetch all items and all fields
