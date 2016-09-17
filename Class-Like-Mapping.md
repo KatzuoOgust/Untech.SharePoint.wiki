@@ -5,14 +5,14 @@
 
 ## Classes
 
-### ContextMap<TContext>
+### ContextMap&lt;TContext&gt;
 
 Start point of class-like mapping.
 
 **Methods:**
 * `ListPart<TContext> List(string listUrl)` - registers site-relative Url of the desirable list and returns **ListPart** that should be used for list configuration.
 
-### ListPart<TContext>
+### ListPart&lt;TContext&gt;
 
 Used for list configuration. New or existing instance will be returned by `ContextMap<TContext>.List` method.
 
@@ -20,7 +20,7 @@ Used for list configuration. New or existing instance will be returned by `Conte
 * `ListPart<TContext> ContentType<TEntity>([NotNull]Expression<Func<TContext, ISpList<TEntity>>> propertyAccessor, [NotNull] ContentTypeMap<TEntity> contentTypeMap)` - assigns specified content type mapping to the specified property accessor.
 * `ListPart<TContext> AnnotatedContentType<TEntity>([NotNull]Expression<Func<TContext, ISpList<TEntity>>> propertyAccessor)` - assigns annotational mapping to the specified property accessor.
 
-### ContentTypeMap<TEntity>
+### ContentTypeMap&lt;TEntity&gt;
 
 This class should be used for content type mapping configuration.
 
