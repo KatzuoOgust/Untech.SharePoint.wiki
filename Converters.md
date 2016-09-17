@@ -55,7 +55,7 @@ Enum          | `_Enum_` | Allows to convert text value into Enum value and vice
 Key-Value     | `_KeyValue_` | Converts `Dictionary<string, string>` from/to string with format: `Key1:Value1;Key2:Value2`. Where `:` - key-value delimiter; `;` - items delimiter. | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/KeyValueFieldConverter.cs)
 Numeric Range | `_NumericRange_` | Converts `Tuple<double, double>` from/to string with format: `Value1..Value2`. | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/NumericRangeFieldConverter.cs)
 
-\* - **Alias** - can be specified in  field type instead of Custom Converter configuration (introduced in ver. 1.1).
+\* - **Alias** - can be specified in  field type instead of Custom Converter configuration (introduced from [ver. 1.1](Roadmap)).
 
 ## Writing own converter
 
