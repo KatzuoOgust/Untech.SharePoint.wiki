@@ -1,6 +1,7 @@
-Namespace [Untech.SharePoint.Common.Mappings.Annotation](../tree/master/Untech.SharePoint.Common/Mappings/Annotation)
+#### Briefly
 
-[Examples & tests](../tree/master/Untech.SharePoint.Common/Mappings/Annotation)
+* Namespace [Untech.SharePoint.Common.Mappings.Annotation](../tree/master/Untech.SharePoint.Common/Mappings/Annotation)
+* [Examples & tests](../tree/master/Untech.SharePoint.Common/Mappings/Annotation)
 
 #### SpFieldAttribute
 
@@ -14,7 +15,7 @@ CustomConverterType | _Optional_ | Type of custom field converter that implement
 
 #### SpFieldRemovedAttribute
 
-Specifies SP field that was in SP ContentType earlier but it is removed currently.
+Specifies SP field that was in SP ContentType earlier but it was removed and `SpField` cannot be removed from member as it's in base class.
 
 
 #### SpContentTypeAttribute
@@ -28,20 +29,20 @@ Name   | _Optional_ | SP Content Type name. Is not in use.
 
 #### SpListAttribute
 
-Specifies member that should be mapped to SP list. Can configure SP list title.
+Specifies member that should be mapped to SP list. Can configure SP list url.
 
 Option | Required   | Meaning
 -------|------------|---------------
 Url    | Required   | Site-relative url of the SP list.
 
-Example:
+**Example:**
 ```cs
-	public class TestListItem
-	{
-		[SpField]
-		public virtual string Field1 { get; set; }
+public class TestListItem
+{
+	[SpField]
+	public virtual string Field1 { get; set; }
 
-		[SpField]
-		public virtual string Field2 { get; set; }
-	}
+	[SpField]
+	public virtual string Field2 { get; set; }
+}
 ```

@@ -1,4 +1,4 @@
-**Contents**
+#### Contents
 
 1. [Project structure](#project-structure)
 2. [Pre-requisites](#pre-requisites)
@@ -15,6 +15,7 @@ This project consists from next main projects (i.e. libraries):
 * Untech.SharePoint.Client.Test - comprises tests for Client-specific code and specification-based tests.
 * Untech.SharePoint.Server.Test - includes tests for Server-specific code and specification-based tests.
 
+**[Back to Top](#contents)**
 
 ## Pre-requisites
 
@@ -27,13 +28,14 @@ This project consists from next main projects (i.e. libraries):
 
 **Untech.SharePoint.Server** dependencies:
 * Untech.SharePoint.Common
-* Microsoft.SharePoint.dll ver 15.0.
+* Microsoft.SharePoint.dll ver 16.1.
 
 **NOTE:** Detailed info about dependencies and their version can be checked in NuGet:
 * [Common](https://www.nuget.org/packages/Untech.SharePoint.Common/)
 * [Client](https://www.nuget.org/packages/Untech.SharePoint.Client/)
 * [Server](https://www.nuget.org/packages/Untech.SharePoint.Server/)
 
+**[Back to Top](#contents)**
 
 ## Installation
 
@@ -50,3 +52,5 @@ Installation will depend on object model you use:
 	```powershell
 		Install-Package Untech.SharePoint.Server
 	```
+
+**[Back to Top](#contents)**

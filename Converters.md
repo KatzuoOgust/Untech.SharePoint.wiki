@@ -47,13 +47,13 @@ These libraries have built-in field converters for next field types:
 
 All custom converters can be found in `Untech.SharePoint.Common.Converters.Custom` namespace.
 
-Name          | Description | Source
---------------|-------------|--------
-Xml           | This converter uses XmlSerializer from System.Xml.Serialization namespace. | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/XmlFieldConverter.cs)
-Json          | It uses Newtonsoft.Json.JsonConvert. | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/JsonFieldConverter.cs)
-Enum          | Allows to convert text value into Enum value and vice versa. Text value should match with enum name and/or with value that was specified in EnumMemberAttribute (attribute from System.ComponentModel namespace). | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/EnumFieldConverter.cs)
-Key-Value     | Converts `Dictionary<string, string>` from/to string with format: `Key1:Value1;Key2:Value2`. Where `:` - key-value delimiter; `;` - items delimiter. | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/KeyValueFieldConverter.cs)
-Numeric Range | Converts `Tuple<double, double>` from/to string with format: `Value1..Value2`. | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/NumericRangeFieldConverter.cs)
+Name          | Alias (field type) | Description | Source
+--------------|--------------------|-------------|--------
+Xml           | `_Xml_` | This converter uses XmlSerializer from System.Xml.Serialization namespace. | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/XmlFieldConverter.cs)
+Json          | `_Json_` | It uses Newtonsoft.Json.JsonConvert. | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/JsonFieldConverter.cs)
+Enum          | `_Enum_` | Allows to convert text value into Enum value and vice versa. Text value should match with enum name and/or with value that was specified in EnumMemberAttribute (attribute from System.ComponentModel namespace). | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/EnumFieldConverter.cs)
+Key-Value     | `_KeyValue_` | Converts `Dictionary<string, string>` from/to string with format: `Key1:Value1;Key2:Value2`. Where `:` - key-value delimiter; `;` - items delimiter. | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/KeyValueFieldConverter.cs)
+Numeric Range | `_NumericRange_` | Converts `Tuple<double, double>` from/to string with format: `Value1..Value2`. | [Source](../blob/master/Untech.SharePoint.Common/Converters/Custom/NumericRangeFieldConverter.cs)
 
 
 ## Writing own converter

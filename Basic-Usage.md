@@ -1,4 +1,4 @@
-**Basic steps**
+#### Contents
 
 1. [Create and annotate entities](#create-and-annotate-entities)
 2. [Create data context](#create-data-context)
@@ -19,6 +19,7 @@
   * Full list of annotational attributes can be found [here](Annotation-Mapping). 
   * [Class-like mapping](Class-Like-Mapping) can be used alternatively.
 
+**[Back to Top](#contents)**
 
 ## Create data context
 
@@ -29,64 +30,66 @@
 * Add getter to list properties: `return GetList(ctx => ThisProperty);`.
 * Annotate list properties with SpList attribute.
 
-Example:
+**Example:**
 ```cs
-	public class DataContext : SpContext<DataContext>
+public class DataContext : SpContext<DataContext>
+{
+	public DataContext(ICommonService commonService)
+		: base(commonService) { }
+
+	[SpList("/Lists/News")]
+	public ISpList<NewsModel> News 
 	{
-		public DataContext(ICommonService commonService)
-			: base(commonService) { }
-
-		[SpList("/Lists/News")]
-		public ISpList<NewsModel> News 
-		{
-			get { return GetList(x => x.News); }
-		}
-
-		[SpList("/Lists/Events")]
-		public ISpList<EventModel> Events
-		{
-			get { return GetList(x => x.Events); }
-		}
-
-		[SpList("/Lists/Teams")]
-		public ISpList<TeamModel> Teams
-		{
-			get { return GetList(x => x.Teams); }
-		}
-
-		[SpList("/Lists/Projects")]
-		public ISpList<ProjectModel> Projects
-		{
-			get { return GetList(x => x.Projects); }
-		}
+		get { return GetList(x => x.News); }
 	}
+
+	[SpList("/Lists/Events")]
+	public ISpList<EventModel> Events
+	{
+		get { return GetList(x => x.Events); }
+	}
+
+	[SpList("/Lists/Teams")]
+	public ISpList<TeamModel> Teams
+	{
+		get { return GetList(x => x.Teams); }
+	}
+
+	[SpList("/Lists/Projects")]
+	public ISpList<ProjectModel> Projects
+	{
+		get { return GetList(x => x.Projects); }
+	}
+}
 ```
+
+**[Back to Top](#contents)**
 
 ## Build config
 
 * Initialize config builder.
 
 ```cs
-	var cfgBuilder = Untech.SharePoint.Client.Config.ClientConfig.Begin() // CSOM
-	var cfgBuidler = Untech.SharePoint.Server.Config.ServerConfig.Begin() // SSOM
+	var cfgBuilder = Untech.SharePoint.Client.Config.ClientConfig.Begin(); // CSOM
+	var cfgBuidler = Untech.SharePoint.Server.Config.ServerConfig.Begin(); // SSOM
 ```
 
-**NOTE**: Configuration that was built with ClientConfig cannot be used with SSOM as well as ServerConfig cannot be used with CSOM. 
-*ClientConfig* - registers common & client specific field converters.
-*ServerConfig* - registers common & server specific field converters.
+**NOTE**: Configuration that was built with `ClientConfig` cannot be used with **SSOM** as well as `ServerConfig` cannot be used with **CSOM**. 
+- *ClientConfig* - registers common & client specific field converters.
+- *ServerConfig* - registers common & server specific field converters.
 
 
 * Register all data contexts and specify their mappings sources:
 
 ```cs
 	cfgBuilder.RegisterMappings(n => n.Annotated<WebDataContext>());
-
 ```
 
 * Complete configuration: `var cfg = cfgBuilder.Build();`
 
-**NOTE**: Configuration instance can be done as a singleton.
+**NOTE**: Configuration instance can be made as a singleton.
 
+**[Back to Top](#contents)**
 
 ## Context initialization and usage
 
@@ -101,18 +104,26 @@ Example:
     var ctx = new DataContext(new SpServerCommonService(web, serverCfg));
 ```
 
+**[Back to Top](#contents)**
+
 ## Build LINQ Query
 
-ISpList<T> inherits from IQueryable<T> so you can query items like in example below:
+ISpList<T> inherits IQueryable<T> so you can query items like in example below:
 ```cs
 	var result = ctx.TestList
         .Where(n => n.SomeField.StartsWith("TTT") && n.SomeField2 == "Approved")
         .Where(n => n.Title.Contains("LALA"))
         .ToList();
-
 ```
 
-**NOTE**: Each Linq-query will add equality-filter by default if it's not an external list. That additional filter will be represented in CAML-query by equality with content type id. There are also should be mentioned that this behaviour can be changed during `GetList` call in data context.
+**NOTE**: Each Linq-query will add equality-filter by default if it's not an external list. That additional filter will be represented in CAML-query by equality with content type id. There also should be mentioned that this behaviour can be changed during `GetList` call in data context.
+```cs
+public ISpList<Entity> Entities {
+       	get { return GetList(c => c.Entities, SpListOptions.NoFilteringByContentType); } 
+}
+```
+
+**[Back to Top](#contents)**
 
 ## Get, Add, Update, Delete item
 
@@ -122,3 +133,5 @@ They can be used with non-external SP lists only and entity type should have map
 ```cs
 	ctx.TestList.Update(item);
 ```
+
+**[Back to Top](#contents)**

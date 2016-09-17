@@ -24,4 +24,3 @@
 
 **Support**
 * [FAQ](FAQ)
-* [Problems](Troubleshooting)
