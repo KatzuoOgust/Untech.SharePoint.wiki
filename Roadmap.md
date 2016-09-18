@@ -1,8 +1,12 @@
-## Ver. 1.1 (On-going)
+## Ver. 1.1
+
+**Status**: On-going.
 
 * **[NEW]** Added [aliases](https://github.com/Happi-cat/Untech.SharePoint/pull/9) for custom converters
 
-## Ver. 1.0 (Released)
+## Ver. 1.0
+
+**Status**: Released.
 	
 * **[NEW]** Use site-relative list url instead of title.
 * **[NEW]** Added class-like mapping, i.e. mapping using ContextMap, ContentTypeMap classes.
@@ -16,7 +20,9 @@
 * **[FIX]** Fixed issue with local|utc dates in DateTimeFieldConverter.
 * **[FIX]** Fixed issue with time value in CAML queries.
 
-## Ver. 0.9 (Released)
+## Ver. 0.9
+
+**Status**: Released.
 
 * **[NEW]** Meta and query models.
 * **[NEW]** Mapping source API.
