@@ -77,7 +77,7 @@ Represents MetaData for SP Field.
 * `bool AllowMultipleValues` - Gets or sets whether this SP field is allow multiple values.
 * `string LookupList` - Gets or sets List Title if the current field is a Lookup.
 * `string LookupField` - Gets or sets List Field InternalName if the current field is a Lookup.
-* `IFieldConverter Converter` - Gets or sets converter associated with the current field.
+* `IFieldConverter Converter` - Gets or sets converter associated with the current field. Will be populated automatically.
 * `Type CustomConverterType` - Gets or sets converter type if custom field conversion is required.
 * `MemberInfo Member` - Gets associated **MemberInfo**.
 * `string MemberName` - Gets associated member name.

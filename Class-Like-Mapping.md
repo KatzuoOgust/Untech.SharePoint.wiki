@@ -14,6 +14,7 @@ Start point of class-like mapping.
 
 ### ListPart&lt;TContext&gt;
 
+
 Used for list configuration. New or existing instance will be returned by `ContextMap<TContext>.List` method.
 
 **Methods:**
@@ -108,5 +109,5 @@ public class SmallDataContextMap : ContextMap<SmallDataContext>
 
 ```cs
 	cfgBuilder
-		.RegisterMappings(n => new SmallDataContextMap());
+		.RegisterMappings(n => n.ClassLike(new SmallDataContextMap()));
 ```
