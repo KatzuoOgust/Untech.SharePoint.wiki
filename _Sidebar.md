@@ -11,7 +11,6 @@
 **Advanced usage**
 * [How It Works](How-It-Works)
 * [Meta Models](Meta-Models)
-* [Query Models](Query-Models)
 * [Mappings Sources](Mappings-Sources)
 	* [Annotations](Annotation-Mapping)
 	* [Class-Like mapping](Class-Like-Mapping)
