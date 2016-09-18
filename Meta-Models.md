@@ -5,7 +5,13 @@
 
 Represents MetaData of **ISpContext**.
 
-* `MetaContext([NotNull]IReadOnlyCollection<IMetaListProvider> listProviders)` - Initializes a new instance with providers of **[MetaList](#class-metalist)** associated with the current context.
+**Constructor:**
+
+* `MetaContext([NotNull]IReadOnlyCollection<IMetaListProvider> listProviders)` - Initializes a new instance with next arguments:
+	* `listProviders` - providers of **[MetaList](#class-metalist)** associated with the current context.
+
+**Properties:**
+
 * `MetaListCollection Lists` - Gets collection of child **[MetaList](#class-metalist)**.
 * `string Url` - Gets or sets SP Web Url.
 
@@ -13,10 +19,14 @@ Represents MetaData of **ISpContext**.
 
 Represents MetaData for SP List
 
-* `MetaList([NotNull]MetaContext context, [NotNull]string listUrl, [NotNull]IReadOnlyCollection<IMetaContentTypeProvider> contentTypeProviders)` - Initializes new instance with:
-	* `context` - Metadata of parent **ISpContext**;
-	* `listUrl` - Current list url, ;
-	* `contentTypeProviders` - Providers of **[MetaContentType](#class-metacontenttype)** that associated with current list.
+**Constructor:**
+
+* `MetaList([NotNull]MetaContext context, [NotNull]string listUrl, [NotNull]IReadOnlyCollection<IMetaContentTypeProvider> contentTypeProviders)` - Initializes new instance with next parameters:
+	* `context` - metadata of parent **ISpContext**;
+	* `listUrl` - current list's site-relative URL;
+	* `contentTypeProviders` - providers of **[MetaContentType](#class-metacontenttype)** that associated with current list.
+
+**Properties:**
 
 * `string Url` - Gets the site-relative URL at which the list was placed.
 * `string Title` - Gets or sets current list title.
@@ -28,10 +38,14 @@ Represents MetaData for SP List
 
 Represents MetaData for SP ContentType.
 
-* `MetaContentType([NotNull]MetaList list, [NotNull]Type entityType, [NotNull]IReadOnlyCollection<IMetaFieldProvider> fieldProviders)` - Initializes new instance.
-	* `list`- Metadata of parent SP List;
-	* `entityType` - Equivalent .NET type;
-	* `fieldProviders` - Providers of **[MetaField](#class-metafield)** that associated with current content type.
+**Constructor:**
+
+* `MetaContentType([NotNull]MetaList list, [NotNull]Type entityType, [NotNull]IReadOnlyCollection<IMetaFieldProvider> fieldProviders)` - Initializes new instance using next arguments:
+	* `list`- metadata of parent SP List;
+	* `entityType` - equivalent .NET type;
+	* `fieldProviders` - providers of **[MetaField](#class-metafield)** that associated with current content type.
+
+**Properties:**
 
 * `string Id` - Gets or sets ConetnTypeId
 * `string Name` - Gets or sets ContentType display name.
@@ -43,10 +57,14 @@ Represents MetaData for SP ContentType.
 
 Represents MetaData for SP Field.
 
-* `MetaField([NotNull]MetaContentType contentType, [NotNull]MemberInfo member, [NotNull]string internalName)` - Initializes new instance with:
-	* `contentType` - Parent <see cref="MetaContentType"/>.
-	* `member` - Field or property <see cref="MemberInfo"/>.
+**Constructor:**
+
+* `MetaField([NotNull]MetaContentType contentType, [NotNull]MemberInfo member, [NotNull]string internalName)` - Initializes new instance and accept next parameters:
+	* `contentType` - parent **[MetaContentType](#class-metacontenttype)**;
+	* `member` - field or property **MemberInfo**;
 	* `internalName` - InternalName of the associated SP Field.
+
+**Properties:**
 
 * `Guid Id` - Gets or sets SP Field Id.
 * `string Title` - Gets or sets SP Field DisplayName.
