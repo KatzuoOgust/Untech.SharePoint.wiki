@@ -1,7 +1,7 @@
 #### Briefly
 
-* Namespace [Untech.SharePoint.Common.Mappings.ClassLike](../tree/master/Untech.SharePoint.Common/Mappings/ClassLike)
-* [Examples & tests](../tree/master/Untech.SharePoint.Common.Test/Mappings/ClassLike)
+* Namespace [Untech.SharePoint.Common.Mappings.ClassLike](../tree/master/Src/Untech.SharePoint.Common/Mappings/ClassLike)
+* [Examples & tests](../tree/master/Src/Untech.SharePoint.Common.Test/Mappings/ClassLike)
 
 ## Classes
 
