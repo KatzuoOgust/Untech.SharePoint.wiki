@@ -1,4 +1,4 @@
-<p align = center>[[images/how-it-works-1.png]]</p>
+<p align = center>[[images/how-it-works-1.PNG]]</p>
 
 ## Query Pipeline
 
