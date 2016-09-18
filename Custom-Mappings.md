@@ -52,18 +52,18 @@ Represents interface of **[MetaContext](Meta-Models#class-metacontext)** provide
 
 Represents interface of **[MetaList](Meta-Models#class-metalist)** provider.
 
-* `MetaList GetMetaList(MetaContext parent)` - Returns instance of **[MetaList](Meta-Models#class-metalist)**.
+* `MetaList GetMetaList([NotNull]MetaContext parent)` - Returns instance of **[MetaList](Meta-Models#class-metalist)**.
 
 ### Interface IMetaContentTypeProvider
 
 Represents interface of **[MetaContentType](Meta-Models#class-metacontenttype)** provider.
 
-* `MetaContentType GetMetaContentType(MetaList parent)` - Returns instance of **[MetaContentType](Meta-Models#class-metacontenttype)**.
+* `MetaContentType GetMetaContentType([NotNull]MetaList parent)` - Returns instance of **[MetaContentType](Meta-Models#class-metacontenttype)**.
 
 ### Interface IMetaFieldProvider
 
 Represents interface of **[MetaField](Meta-Models#class-metafield)** provider.
 
-* `MetaField GetMetaField(MetaContentType parent)` - Returns instance of **[MetaField](Meta-Models#class-metafield)**.
+* `MetaField GetMetaField([NotNull]MetaContentType parent)` - Returns instance of **[MetaField](Meta-Models#class-metafield)**.
 
 **[Back to Top](#contents)**
