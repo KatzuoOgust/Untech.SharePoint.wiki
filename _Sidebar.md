@@ -1,14 +1,17 @@
 ### Intro
+---
 * [About](About)
 * [Roadmap](Roadmap)
 * [Perfomance](Perfomance)
 
 ### Getting started
+---
 * [Getting Started](Getting-Started)
 	* [Installation](Getting-Started#installation)
 * [Basic Usage](Basic-Usage)
 
 ### Advanced usage
+---
 * [How It Works](How-It-Works)
 * [Meta Models](Meta-Models)
 * [Mappings Sources](Mappings-Sources)
@@ -22,4 +25,5 @@
 * [Diagnostics](Diagnostics)
 
 ### Support
+---
 * [FAQ](FAQ)
