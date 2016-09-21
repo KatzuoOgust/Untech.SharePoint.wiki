@@ -14,7 +14,7 @@
 * [Mappings Sources](Mappings-Sources)
 	* [Annotations](Annotation-Mapping)
 	* [Class-Like mapping](Class-Like-Mapping)
-	* [Cusstom](Custom-Mappings)
+	* [Custom](Custom-Mappings)
 * [Converters](Converters)
 	* [Built-in](Converters#built-in-converters)
 	* [Custom](Converters#custom-converters)
