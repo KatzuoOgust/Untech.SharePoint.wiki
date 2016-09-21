@@ -1,14 +1,14 @@
-**Intro**
+### Intro
 * [About](About)
 * [Roadmap](Roadmap)
 * [Perfomance](Perfomance)
 
-**Getting started**
+### Getting started
 * [Getting Started](Getting-Started)
 	* [Installation](Getting-Started#installation)
 * [Basic Usage](Basic-Usage)
 
-**Advanced usage**
+### Advanced usage
 * [How It Works](How-It-Works)
 * [Meta Models](Meta-Models)
 * [Mappings Sources](Mappings-Sources)
@@ -21,5 +21,5 @@
 	* [Writing Converter](Converters#writing-own-converter)
 * [Diagnostics](Diagnostics)
 
-**Support**
+### Support
 * [FAQ](FAQ)
