@@ -1,12 +1,20 @@
 #### Contents
 
-* [Ver. 1.1](#ver-11)
-* [Ver. 1.0](#ver-10)
-* [Ver. 0.9](#ver-09)
+* [Ver. 1.0.1](#ver-101)
+* [Ver. 1.0.0](#ver-10)
+* [Ver. 0.9.x](#ver-09)
 
-## Ver. 1.1
+## Ver. 1.0.2
 
-**Status**: On-going.
+**Status**: Released.
+
+* [FIX] added guard block for cases when NoFilteringByContentType was selected (will prevent Add, Update operations)
+
+**Status**: Released.
+
+## Ver. 1.0.1
+
+**Status**: Released.
 
 * **[NEW]** Added [aliases](https://github.com/Happi-cat/Untech.SharePoint/pull/9) for custom converters
 
