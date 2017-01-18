@@ -9,7 +9,7 @@
 
 **Status**: Released.
 
-* **[FIX]** Added guard block for cases when NoFilteringByContentType was selected (will prevent Add, Update operations)
+* **[FIX]** Added guard block for cases when NoFilteringByContentType was selected (will prevent Add, Update operations as they can silently override content type id)
 
 **[Back to Top](#contents)**
 
