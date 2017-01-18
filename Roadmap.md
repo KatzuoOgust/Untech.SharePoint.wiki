@@ -11,7 +11,7 @@
 
 * [FIX] added guard block for cases when NoFilteringByContentType was selected (will prevent Add, Update operations)
 
-**Status**: Released.
+**[Back to Top](#contents)**
 
 ## Ver. 1.0.1
 
